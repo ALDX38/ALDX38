@@ -1,4 +1,6 @@
-### `> Hello! I'm Angelo`
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FACC15&center=true&vCenter=true&width=700&lines=Hi!+I'm+Angelo+%E2%80%94+FAETERJ+(3rd+Semester);Looking+for+an+Internship+Opportunity;Learning+JavaScript+%26+Linux+on+Raspberry+Pi" alt="Typing SVG" />
+</p>
 
 💫 **About Me:**
 Hi! 👋 I'm **Angelo** (`he/him`), a **3rd-semester** student at **FAETERJ** looking for an **internship opportunity** to grow as a developer and contribute to real projects.
@@ -26,13 +28,17 @@ Hi! 👋 I'm **Angelo** (`he/him`), a **3rd-semester** student at **FAETERJ** lo
 
 ---
 
-### 🎮 Mascote / Destaque Visual:
+### 🐉 Destaque Visual (Future Gohan / Bleach):
 
-![Mascote ou GIF](URL_DA_SUA_IMAGEM_AQUI)
+<p align="center">
+  <img src="COLOQUE_AQUI_O_LINK_DO_GIF_OU_IMAGEM" alt="Future Gohan / Bleach" width="260" />
+</p>
 
 ---
 
-### 📊 GitHub Stats:
+### 📊 GitHub Stats & Activity:
 
-![Angelo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&theme=radical)
+![Angelo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ALDX38&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ALDX38&layout=compact&theme=radical)
+
+[![Angelo's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ALDX38&theme=react-dark&hide_border=true)](https://github.com/ALDX38)
