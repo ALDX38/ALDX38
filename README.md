@@ -28,17 +28,9 @@ Hi! 👋 I'm **Angelo** (`he/him`), a **3rd-semester** student at **FAETERJ** lo
 
 ---
 
-### 🐉 Destaque Visual (Future Gohan / Bleach):
-
-<p align="center">
-  <img src="COLOQUE_AQUI_O_LINK_DO_GIF_OU_IMAGEM" alt="Future Gohan / Bleach" width="260" />
-</p>
-
----
-
 ### 📊 GitHub Stats & Activity:
 
-![Angelo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ALDX38&show_icons=true&theme=radical)
+![Angelo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ALDX38&show_icons=true&hide_rank=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ALDX38&layout=compact&theme=radical)
 
 [![Angelo's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ALDX38&theme=react-dark&hide_border=true)](https://github.com/ALDX38)
