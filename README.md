@@ -5,7 +5,7 @@
 💫 **About Me:**
 Hi! 👋 I'm **Angelo** (`he/him`), a **3rd-semester** student at **FAETERJ** looking for an **internship opportunity** to grow as a developer and contribute to real projects.
 
-- 🌱 **Currently learning:** JavaScript and **Linux on Raspberry Pi**
+- 🌱 **Currently learning:** Python and **Linux on Raspberry Pi**
 - 🎓 **Education:** FAETERJ — 3rd semester (seeking an **internship**)
 - 💞️ **Collaboration:** Open to collaborating on beginner-friendly projects and learning with other devs
 - 📫 **Reach me at:** [angelonunes569@gmail.com](mailto:angelonunes569@gmail.com)
